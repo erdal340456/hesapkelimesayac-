@@ -1,6 +1,6 @@
 # Word Counter
 
-A simple Python school project that counts word frequencies in a text file.
+A simple Python project that counts word frequencies in a text file.
 
 ## About the Project
 
